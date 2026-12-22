@@ -4,7 +4,7 @@
     "title": "Welcome to the Biker Church App!",
     "date": "2026-07-22",
     "body": "This is your wall. Announcements will show up here, check the calendar tab for upcoming events.\n\n[Check out our Facebook Group](https://www.facebook.com/share/g/186Jyd9XmF/)",
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "post-mrxfwa70-20ebp",
@@ -167,9 +167,9 @@
   {
     "id": "post-mwm9mg4b-5dizw",
     "title": "Biker Church Winter Break",
-    "date": "2026-12-22",
+    "date": "2026-12-15",
     "body": "Biker Church will not meet on Tuesday 12/22 and 12/29\n\nHave a blessed and safe Christmas and Happy New Year!",
-    "pinned": true,
+    "pinned": false,
     "image": "assets/posts/post-mwm9mg4b-5dizw.jpg",
     "imageVersion": 1795015064630
   },
@@ -178,7 +178,7 @@
     "title": "SUBMIT YOUR MOTTO SUGGESTIONS",
     "date": "2026-12-08",
     "body": "Submit your suggestions for the 2027 Biker Church motto by 12/8, then come to the Christmas Party to vote on which you like best!",
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "post-mwy7ji9w-dekj2",
@@ -192,7 +192,7 @@
     "title": "Pie Auction Winner!",
     "date": "2026-11-25",
     "body": "Thanks to all who bid on the pie to support the Christmas Bag fund.\nThis is the Dutch Apple pie made by the Pie Queen.",
-    "pinned": true,
+    "pinned": false,
     "image": "assets/posts/post-mwyxa60s-tvlir.jpg",
     "imageVersion": 1795780396775
   },
