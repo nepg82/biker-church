@@ -29,20 +29,20 @@
   {
     "id": "evt-mwyxg1ep-cwval",
     "title": "Biker Church",
-    "date": "2026-12-01",
+    "date": "2027-01-05",
     "time": "19:00",
     "endTime": "19:30",
     "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
-    "description": "Doc preaching\n\"Receive, Don't take\"\nGenesis 2:7; Genesis 3:1-9; John 20:22"
+    "description": "Pastor Don Preaching"
   },
   {
     "id": "evt-mwyxh9il-2g1x6",
     "title": "Biker Church",
-    "date": "2026-12-08",
+    "date": "2027-01-12",
     "time": "19:00",
     "endTime": "19:30",
     "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
-    "description": "Nick Preaching on 1 John 5:13-21"
+    "description": "Doc Preaching"
   },
   {
     "id": "evt-mwyxjgej-5q7k6",
@@ -52,5 +52,59 @@
     "endTime": "10:15",
     "location": "Coffee and Stone Café\n84 Webster Street\nNorth Tonawanda, NY 14120",
     "description": ""
+  },
+  {
+    "id": "evt-mxyngjes-gvpmt",
+    "title": "Biker Church",
+    "date": "2027-01-19",
+    "time": "19:00",
+    "endTime": "19:30",
+    "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
+    "description": "Nick preaching on 2 John 1-6"
+  },
+  {
+    "id": "evt-mxynhdxe-4c2bx",
+    "title": "Biker Church",
+    "date": "2027-01-26",
+    "time": "19:00",
+    "endTime": "19:30",
+    "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
+    "description": "Pastor Don preaching"
+  },
+  {
+    "id": "evt-mxyni424-3bg1x",
+    "title": "Biker Church",
+    "date": "2027-02-02",
+    "time": "19:00",
+    "endTime": "19:30",
+    "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
+    "description": "Doc preaching"
+  },
+  {
+    "id": "evt-mxyniq7s-yojbi",
+    "title": "Biker Church",
+    "date": "2027-02-09",
+    "time": "19:00",
+    "endTime": "19:30",
+    "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
+    "description": "Nick preaching on 2 John 7-13"
+  },
+  {
+    "id": "evt-mxynj76g-3ust3",
+    "title": "Biker Church",
+    "date": "2027-02-16",
+    "time": "19:00",
+    "endTime": "19:30",
+    "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
+    "description": "Don preaching"
+  },
+  {
+    "id": "evt-mxynjqmf-lzp8c",
+    "title": "Biker Church",
+    "date": "2027-02-23",
+    "time": "19:00",
+    "endTime": "19:30",
+    "location": "Open Arms Community Church\n4143 Beach Ridge Rd\nNorth Tonawanda, NY 14120",
+    "description": "Doc preaching"
   }
 ]
