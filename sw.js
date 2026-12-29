@@ -1,4 +1,4 @@
-const CACHE_NAME = 'biker-church-v2.2.1';
+const CACHE_NAME = 'biker-church-v2.2.2';
 
 const SHELL_FILES = [
   './index.html',
@@ -23,7 +23,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) =>
-      Promise.all(names.filter((n) => n !== CACHE_NAME).map((n) => caches.delete(n)))
+      Promise.all(names.filter(n => n.startsWith('biker-church-') && n !== CACHE_NAME).map((n) => caches.delete(n)))
     )
   );
   self.clients.claim();
